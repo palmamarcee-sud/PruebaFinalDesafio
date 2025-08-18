@@ -214,3 +214,32 @@ section[id] {
 #Contenido .table-title .icon-badge {
   margin: 0;
 } /* evita centrado */
+
+/* Botón blanco con texto celeste y borde blanco (compatible BS 5.1) */
+.btn.btn-white-info {
+  background-color: #ffffff;
+  color: #0dcaf0;
+  border: 1px solid #ffffff;
+}
+
+.btn.btn-white-info:hover,
+.btn.btn-white-info:focus {
+  background-color: #ffffff;
+  color: #0bbcd6; /* un pelito más oscuro al pasar */
+  border-color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 0 0 0.25rem rgba(13, 202, 240, 0.25); /* focus ring */
+}
+
+.btn.btn-white-info:active {
+  background-color: #f9ffff;
+  color: #0bbcd6;
+  border-color: #ffffff;
+}
+
+.btn.btn-white-info:disabled {
+  background-color: #ffffff;
+  color: #0dcaf0;
+  border-color: #ffffff;
+  opacity: 0.65;
+}
