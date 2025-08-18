@@ -13,9 +13,7 @@
   .brand-logo {
     width: 150px;
   }
-}
-
-/* Desktop */
+} /* Desktop */
 @media (min-width: 768px) and (max-width: 991px) {
   .brand-logo {
     width: 140px;
@@ -27,28 +25,48 @@
   }
 } /* Móvil */
 
+/* Links de la navbar (mejor contraste y hover) */
+.navbar .nav-link {
+  color: #e5e7eb !important;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: #0dcaf0 !important;
+}
+
 /* Tipografía y compensación por navbar fija */
 html {
   scroll-behavior: smooth;
 }
-
 body {
   font-family: "Raleway", sans-serif;
-  padding-top: 70px;
+  padding-top: 70px; /* compensa fixed-top */
+}
+
+/* Evitar que la navbar tape los títulos al navegar por anclas */
+section[id] {
+  scroll-margin-top: 80px;
 }
 
 /* ===== HERO SECTION ===== */
 #Hero-Section {
-  min-height: 75vh; /* alto visible */
-  color: #fff;
-
+  min-height: 75vh;
+  color: #111827; /* texto oscuro por defecto */
   /* overlay + imagen */
   background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
     url("../img/Foto-Marcee.jpeg");
-
   background-repeat: no-repeat;
   background-size: cover;
   background-position: left center;
+  display: flex;
+  align-items: center;
+}
+
+/* texto del hero más legible sobre el overlay */
+#Hero-Section h1,
+#Hero-Section p {
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
 }
 
 @media (max-width: 768px) {
@@ -58,26 +76,24 @@ body {
   }
 }
 
-/* ===== SECCIÓN MIS TRABAJOS ===== */
-#Mis-trabajos .image-top {
-  height: 250px;
+/* ===== CARDS/IMÁGENES ===== */
+/* Antes solo aplicaba en #Mis-trabajos; ahora general para todos los .image-top */
+.image-top {
+  height: 200px;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
 }
 
-/* ===== CONTACTO ===== */
-#Contacto form label {
-  font-weight: 700;
-  color: #222;
-}
-@media (max-width: 768px) {
-  #Contacto form label {
-    font-weight: 400;
-  }
-  .navbar-brand {
-    width: 100px;
-  }
+/* También dejas esta si usas <img class="card-img-top"> en otras cards */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
 }
 
 /* ===== CARDS GENÉRICAS ===== */
@@ -105,15 +121,6 @@ body {
   color: #0dcaf0;
 }
 
-/* Imágenes superiores uniformes */
-.card-img-top {
-  height: 200px;
-  object-fit: cover;
-  object-position: center;
-  border-top-left-radius: 12px;
-  border-top-right-radius: 12px;
-}
-
 /* Tipografía de cards */
 .card-title {
   font-size: 1.25rem;
@@ -123,7 +130,6 @@ body {
   font-size: 0.95rem;
   line-height: 1.6;
 }
-
 @media (max-width: 576px) {
   .card-img-top {
     height: 180px;
@@ -134,4 +140,24 @@ body {
   .card-text {
     font-size: 0.93rem;
   }
+}
+
+/* ===== CONTACTO ===== */
+#Contacto form label {
+  font-weight: 700;
+  color: #222;
+}
+@media (max-width: 768px) {
+  #Contacto form label {
+    font-weight: 400;
+  }
+  .navbar-brand {
+    width: 100px;
+  }
+}
+
+/* ===== BOTONES ===== */
+/* Asegura contraste del botón info (BS 5.1) */
+.btn-info {
+  color: #fff;
 }
