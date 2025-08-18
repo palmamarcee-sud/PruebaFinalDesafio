@@ -1,52 +1,165 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Proyectos — Marcee Palma</title>
+
+    <!-- Raleway -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3"
+          crossorigin="anonymous" />
+
+    <!-- Font Awesome (ya lo usas en el index) -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/css/all.min.css"
+          integrity="sha512-q3eWabyZPc1XTCmF+8/LuE1ozpg5xxn7iO89yfSOd5/oKvyqLngoNGsx8jq92Y8eXJ/IRxQbEC+FGSYxtk2oiw=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Tus estilos globales -->
+    <link rel="stylesheet" href="assets/css/style.css" />
   </head>
-  <body>
-    <table>
-      <tr>
-        <th>PROYECTOS</th>
-        <th>IMAGENES DE PROYECTOS</th>
-      </tr>
 
-      <tr>
-        <td>PROYECTO 1: Curriculum Vitae</td>
-        <td>
-          <img src="./Imagen proyecto_1.jpeg" alt="Screenshot" width="300px" />
-        </td>
-      </tr>
+  <body id="top">
+    <!-- NAVBAR igual al index -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html#top">
+          <img src="assets/img/Logo1.jpeg" class="brand-logo" alt="Marcee Palma" />
+        </a>
 
-      <style>
-        table {
-          width: 100%;
-          border-collapse: collapse;
-          margin-top: 1rem;
-        }
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbar" aria-controls="navbar"
+                aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-        th,
-        td {
-          border: 1px solid #ccc;
-          padding: 10px;
-          text-align: center;
-        }
+        <div class="collapse navbar-collapse" id="navbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-5">
+            <li class="nav-item"><a class="nav-link" href="index.html#Educacion">Educación</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#Experiencia">Experiencia</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="proyectos.html">Portafolio</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
 
-        th {
-          background-color: #f2f2f2;
-          font-weight: bold;
-        }
+    <!-- Sub-hero con color de marca -->
+    <header class="bg-info text-white py-5">
+      <div class="container">
+        <h1 class="display-4 fw-bold mb-1">Portafolio</h1>
+        <p class="lead mb-0">Listado de proyectos con capturas.</p>
+      </div>
+      <td>
+        <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-outline-info btn-sm" href="index.html#top">Volver al sitio</a>
+        </div>
+    </td>
+    </header>
 
-        tr:nth-child(even) {
-          background-color: #fafafa;
-        }
+    <!-- Contenido -->
+    <main class="container my-5">
+      <div class="card shadow-sm border-0">
+        <div class="card-body">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="icon-badge"><i class="fas fa-folder-open"></i></div>
+            <h2 class="h3 fw-bold mb-0">Proyectos</h2>
+          </div>
 
-        img {
-          border-radius: 10px;
-          box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-        }
-      </style>
-    </table>
-  </body>
-</html>
+          <div class="table-responsive">
+            <table class="table table-striped align-middle">
+              <thead>
+                <tr>
+                  <th scope="col">Proyecto</th>
+                  <th scope="col" class="text-center">Imagen</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Fila 1 -->
+                <tr>
+                  <td>
+                    <div class="fw-bold">Introducción a HTML</div>
+                    <small class="text-muted">Sitio personal con secciones y estilos del index.</small>
+                  </td>
+                  <td class="text-center" style="width: 340px;">
+                    <!-- Cambia la ruta si usas otro nombre -->
+                    <img src="assets/img/Desafio-1.jpeg"
+                         alt="Captura Desafio-1"
+                         class="img-fluid rounded-3 shadow-sm"
+                         style="max-width: 320px;" />
+                </tr>
+                <!-- Fila 2 -->
+                <tr>
+                  <td>
+                    <div class="fw-bold">Introducción a CSS</div>
+                    <small class="text-muted">Sitio personal con secciones y estilos del index.</small>
+                  </td>
+                  <td class="text-center" style="width: 340px;">
+                    <!-- Cambia la ruta si usas otro nombre -->
+                    <img src="assets/img/Desafio-2.jpeg"
+                         alt="Captura Desafio-2"
+                         class="img-fluid rounded-3 shadow-sm"
+                         style="max-width: 320px;" />
+                </tr>
+                 <!-- Fila 3 -->
+                <tr>
+                  <td>
+                    <div class="fw-bold">Alineando contenido con Flex</div>
+                    <small class="text-muted">Sitio personal con secciones y estilos del index.</small>
+                  </td>
+                  <td class="text-center" style="width: 340px;">
+                    <!-- Cambia la ruta si usas otro nombre -->
+                    <img src="assets/img/Desafio-3.jpeg"
+                         alt="Captura Desafio-3"
+                         class="img-fluid rounded-3 shadow-sm"
+                         style="max-width: 320px;" />
+                </tr>
+                 <!-- Fila 4 -->
+                <tr>
+                  <td>
+                    <div class="fw-bold">Bootstrap</div>
+                    <small class="text-muted">Sitio personal con secciones y estilos del index.</small>
+                  </td>
+                  <td class="text-center" style="width: 340px;">
+                    <!-- Cambia la ruta si usas otro nombre -->
+                    <img src="assets/img/Desafio-4.jpeg"
+                         alt="Captura Desafio-4"
+                         class="img-fluid rounded-3 shadow-sm"
+                         style="max-width: 320px;" />
+                </tr>
+                <!-- Fila 5 -->
+                <tr>
+                  <td>
+                    <div class="fw-bold">Terminal, Git y GitHub</div>
+                    <small class="text-muted">Sitio personal con secciones y estilos del index.</small>
+                  </td>
+                  <td class="text-center" style="width: 340px;">
+                    <!-- Cambia la ruta si usas otro nombre -->
+                    <img src="assets/img/Desafio-5.jpeg"
+                         alt="Captura Desafio-5"
+                         class="img-fluid rounded-3 shadow-sm"
+                         style="max-width: 320px;" />
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer igual al index -->
+     <footer class="bg-dark text-center text-light p-4">
+      <p class="mb-0">
+        &copy; CV Marcela Palma Carrasco 2025. Todos los derechos reservados.
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
