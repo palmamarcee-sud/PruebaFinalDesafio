@@ -185,3 +185,19 @@ section[id] {
   color: #0dcaf0; /* mismo color para los tres */
   line-height: 1;
 }
+
+/* Centrar las tarjetas del Portafolio */
+#Portafolio .row {
+  justify-content: center; /* centra el grupo de columnas */
+}
+
+#Portafolio .col-center {
+  display: flex; /* permite centrar la card dentro */
+}
+
+#Portafolio .col-center > .card {
+  width: 100%;
+  max-width: 520px; /* ancho agradable y parejo */
+  margin-inline: auto; /* centrada dentro de la columna */
+  text-align: center; /* texto centrado */
+}
