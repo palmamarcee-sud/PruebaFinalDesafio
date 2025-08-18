@@ -201,3 +201,16 @@ section[id] {
   margin-inline: auto; /* centrada dentro de la columna */
   text-align: center; /* texto centrado */
 }
+
+/* Portafolio: icono + título a la izquierda */
+#Contenido .table-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: flex-start;
+  text-align: left;
+  margin-bottom: 1rem;
+}
+#Contenido .table-title .icon-badge {
+  margin: 0;
+} /* evita centrado */
